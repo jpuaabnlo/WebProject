@@ -1,0 +1,25 @@
+{
+  "fecha": "2026-11-30",
+  "correctas": 19,
+  "casos": [
+    "URL privada redirige sin sesión",
+    "Registro desde el formulario",
+    "Cliente no ve enlace de gestión",
+    "Comprar funciona y libera el botón",
+    "Carrito se limpia después de comprar",
+    "Historial muestra compra real",
+    "Salir elimina el acceso a páginas",
+    "Alta de personal confirma y limpia el formulario",
+    "Alta de producto desde panel",
+    "Venta manual con selectores y precio correcto",
+    "Editar y descontinuar producto vendido",
+    "Mensaje cuando se intenta borrar un producto vendido",
+    "Baja lógica desde la pantalla",
+    "Empleado no ve alta de personal",
+    "Empleado no ve eliminar",
+    "Catálogo sin desbordamiento en móvil",
+    "Filtro de catálogo",
+    "Scroll solicita otra página de productos",
+    "Sin errores JavaScript: "
+  ]
+}

@@ -1,0 +1,16 @@
+[Unit]
+Description=Tienda Web 2
+After=network.target
+[Service]
+WorkingDirectory=/var/www/web2
+ExecStart=/usr/bin/dotnet /var/www/web2/TiendaWeb2.dll
+Restart=on-failure
+RestartSec=5
+User=web2
+Group=web2
+EnvironmentFile=/etc/web2.env
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

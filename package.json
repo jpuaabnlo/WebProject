@@ -1,0 +1,6 @@
+{
+  "name": "tienda-web2-pruebas",
+  "private": true,
+  "description": "Solo se utiliza para las pruebas opcionales del navegador.",
+  "devDependencies": { "playwright": "1.62.1" }
+}

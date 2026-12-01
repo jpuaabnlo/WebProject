@@ -1,0 +1,29 @@
+PROYECTO FINAL WEB 2 - GIT Y GITHUB
+
+Repositorio del equipo:
+https://github.com/RafaelMtp/Proyecto-Final-Web2
+
+FORMA RECOMENDADA PARA COLABORAR
+   git clone https://github.com/RafaelMtp/Proyecto-Final-Web2.git
+   cd Proyecto-Final-Web2
+
+El propietario debe conceder acceso a los compañeros que necesiten hacer push.
+Una vez que tengan permiso, guardan cambios con git add, git commit y git push.
+Antes de empezar cada sesión, consulten los cambios del equipo con git pull.
+No compartan contraseñas de GitHub ni tokens en el chat o en el repositorio.
+
+BUNDLE: COPIA LOCAL CON EL HISTORIAL DE LA REVISIÓN
+   git clone Proyecto_Final_Web2_Git.bundle Proyecto_Final_Web2_Local
+
+El bundle contiene el historial local; GitHub tiene su propia inicialización.
+Para colaborar en el repositorio publicado, usa el clon de GitHub de arriba.
+No fuerces el push de un bundle sobre la rama del equipo.
+
+Para usar el bundle en OTRO repositorio nuevo y vacío:
+   cd Proyecto_Final_Web2_Local
+   git remote remove origin
+   git remote add origin https://github.com/TU_USUARIO/REPO_NUEVO_VACIO.git
+   git push -u origin main
+
+Nunca subas DatosLocal, bases, contraseñas ni claves JWT/API Key.
+GitHub aloja el código; la aplicación .NET necesita además un hosting.

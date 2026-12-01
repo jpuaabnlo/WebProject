@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+**/.vs/
+**/DatosLocal/
+*.user
+*.suo
+.env
+**/appsettings.Production.json
+.DS_Store
+
+**/node_modules/
+**/servidor.log
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/*.key
+publicar/
